@@ -1,0 +1,15 @@
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\bin\Debug\net8.0\Condicional1.exe
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\bin\Debug\net8.0\Condicional1.deps.json
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\bin\Debug\net8.0\Condicional1.runtimeconfig.json
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\bin\Debug\net8.0\Condicional1.dll
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\bin\Debug\net8.0\Condicional1.pdb
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.AssemblyInfoInputs.cache
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.AssemblyInfo.cs
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.csproj.CoreCompileInputs.cache
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.sourcelink.json
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.dll
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\refint\Condicional1.dll
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.pdb
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\Condicional1.genruntimeconfig.cache
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Condicional1\obj\Debug\net8.0\ref\Condicional1.dll
