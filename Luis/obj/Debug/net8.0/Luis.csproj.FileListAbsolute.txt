@@ -1,0 +1,15 @@
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.AssemblyInfoInputs.cache
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.AssemblyInfo.cs
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.csproj.CoreCompileInputs.cache
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.sourcelink.json
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\bin\Debug\net8.0\Luis.exe
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\bin\Debug\net8.0\Luis.deps.json
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\bin\Debug\net8.0\Luis.runtimeconfig.json
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\bin\Debug\net8.0\Luis.dll
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\bin\Debug\net8.0\Luis.pdb
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.dll
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\refint\Luis.dll
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.pdb
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\Luis.genruntimeconfig.cache
+C:\Users\romme\OneDrive\Desktop\S2-SM2\Luis\obj\Debug\net8.0\ref\Luis.dll
